@@ -1,7 +1,7 @@
 
 
 import './App.css'
-import Watch from '../components/Watch/Watch';
+import Watch from './components/Watch/Watch';
 
 function App() {
 
