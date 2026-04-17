@@ -1,11 +1,15 @@
 import React from 'react';
 
-const watch = () => {
+const Watch = ({watch}) => {
+    const {name,price}=watch;
+
+
     return (
         <div>
-            
+            <h3>Watch: {name} </h3>
+            <p>Price: {price}</p>
         </div>
     );
 };
 
-export default watch;
+export default Watch;
