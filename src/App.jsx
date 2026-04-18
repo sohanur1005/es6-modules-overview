@@ -1,11 +1,19 @@
 
 
+import { useEffect, useState } from 'react';
 import './App.css'
 import Watch from './components/Watch/Watch';
 
 function App() {
 
-  const watches = [
+  const [watches,setWatches]=useState([]);
+  useEffect( ()=>{
+    fetch('/watches.json')
+    .then(res=> res.json())
+    .then(data =>setWatches(data))
+  },[])
+
+  /*const watches = [
   {
     id: 1,
     name: "Apple Watch Series 9",
@@ -51,7 +59,7 @@ function App() {
     display: "AMOLED",
     batteryLife: "12 days"
   }
-];
+]; */
   
 
   return (
